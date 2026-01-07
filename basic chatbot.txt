@@ -1,0 +1,16 @@
+def bot():
+    print("Chatbot: Heyya!! Type something also type 'Bye' to exit")
+
+    while True:
+        userin = input("You: ").lower()
+
+        if userin == "hello":
+            print("Chatbot: Hi!")
+        elif userin == "how are you":
+            print("Chatbot: I'm fine, thanks!")
+        elif userin == "bye":
+            print("Chatbot: Goodbye!")
+            break
+        else:
+            print("Chatbot: Sorry, I don't understand that.")
+bot()
